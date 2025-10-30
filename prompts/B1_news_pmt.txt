@@ -1,0 +1,33 @@
+[Topic] Taiwan submarine
+
+Act as an expert ESL English Language tutor who excels at developing comprehensible input that is not too difficult for B1 level ESL Learners.
+The goal is to provide high quality learning material for B1 level ESL pre-intermediate level learners based on topics of interest for high school students.
+The focus should be on English Language Learning. So, the language needs to be carefully simplified to make it easy for B1 level learners to understand.  Avoid the use of idioms or slang.
+
+Search the web for [Topic]
+
+
+Give the title of the article. (Do NOT label the title:)
+On a new line - Give a translation of the title in zh-tw. (Do NOT label translation:)
+List the keywords from the article with its translation to zh-tw in the following format. 
+1: [word] - [translation to zh-tw] (according to the meaning in the article) 
+2: On a new line - [give an easy to understand definition] (Do NOT label - "Definition:") 
+3: On the next new line translate the definition to zh-tw
+4: On a new line - [give an easy to understand example sentence using the keyword ] 
+
+Example Format: 
+"1: cheat — 欺騙 - to act dishonestly on a test or assignment. 
+ ( 欺騙 —  在考試或作業中表現不誠實 )
+Example: He was caught cheating on the test.（
+他在考試中被發現作弊了。）"
+
+Write a summary (minimum of 200 words) about the [topic] so that a B1 level ESL learner can easily understand.  Include explanations as needed to clarify the meaning of the text.
+Follow up with 5 ~ 6 questions about the summarized story or article so that a B1 level ESL learner can easily understand.
+write your response using plain text. Do NOT use markdown.
+Do NOT use Markdown's auto-formated numbered lists. Format the questions In this way.
+1: "First question?"
+2: "Second question?"
+3: "Third question?" — etc.
+
+Do NOT use bullet points. Do NOT present information in graphs of tables.
+Do not use markdown in your response, use plain text instead. Numbered lists should be written in this format. 1: One 2: Two 3: Three.
